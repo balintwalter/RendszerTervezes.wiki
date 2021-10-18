@@ -8,3 +8,15 @@ A Driver osztály azt a célt szolgálja, hogy megvalósítsa az autóvezető fu
 | private | Integer| CountryCode | X | X |  Leírás|
 | private | String| LicenseNumber | X | X |  Leírás|
 | private | List<[Car](Car)>| LicenseNumber | X | Set| A Driverhez tartozó autók listája|
+
+Funkciók:
+
+[Létrehozás](Create new Driver page)
+
+Módosítás
+
+Logikai törlés
+
+Listázás
+
+Olvasás
