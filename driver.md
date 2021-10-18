@@ -1,4 +1,4 @@
-A Driver osztály azt a célt szolgálja, hogy megvalósítsa az autóvezető funkcióit és tárolja a hozzájuk tartozó [Autókat (Car)]
+A Driver osztály azt a célt szolgálja, hogy megvalósítsa az autóvezető funkcióit és tárolja a hozzájuk tartozó [Autókat] (Car)
 
 | Láthatóság | Típus | Tulajdonság | Get | Set|  Leírás|
 |-----|-----|-----|-----|-----|-----|
