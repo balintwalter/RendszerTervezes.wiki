@@ -4,4 +4,4 @@ Tartalomjegyzék
 
 [Adatmodell](Adatmodell)
 
-[Modell réteg](Modell réteg)
+[Modell réteg](Modellereteg)
