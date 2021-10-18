@@ -11,7 +11,7 @@ A Driver osztály azt a célt szolgálja, hogy megvalósítsa az autóvezető fu
 
 Funkciók:
 
-[Létrehozás](Create new Driver page)
+[Létrehozás](CreateNewDriverPage)
 
 Módosítás
 
